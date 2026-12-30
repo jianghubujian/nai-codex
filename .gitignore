@@ -1,0 +1,15 @@
+﻿# 构建产物 / 临时文件
+*.zip
+*.rar
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+
+# 系统
+.DS_Store
+Thumbs.db
+# 本地产出
+trial*/
+output/
